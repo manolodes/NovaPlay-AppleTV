@@ -1,5 +1,15 @@
 # Nova Play 1.01 · GeForce NOW on Apple TV
 
+## Dishonored 2 · Partie sur Apple TV / Apple TV gameplay
+
+[![Dishonored 2 sur GeForce NOW · Apple TV](Documentation/Video/Dishonored-2.jpg)](Documentation/Video/Dishonored-2.mp4?raw=true)
+
+**[▶ Voir la partie · Watch gameplay](Documentation/Video/Dishonored-2.mp4?raw=true)** · 45 s · 1080p · MP4 · 42.7 MB
+
+*Partie enregistrée sur une Apple TV avec Nova Play et GeForce NOW. · Recorded on an Apple TV running Nova Play with GeForce NOW.*
+
+## Démo de l’interface · Interface demo
+
 [![Nova Play 1.01 · Voir la vidéo sur Apple TV / Watch the Apple TV demo](Documentation/Video/AppleTV-Preview.jpg)](Documentation/Video/Nova-Play-1.01-Apple-TV.mp4?raw=true)
 
 **[▶ Voir la démo · Watch the demo](Documentation/Video/Nova-Play-1.01-Apple-TV.mp4?raw=true)** · 45 s · Full HD · MP4 · 9.4 MB
