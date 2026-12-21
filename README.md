@@ -8,6 +8,16 @@
 
 *Partie enregistrée sur une Apple TV avec Nova Play et GeForce NOW. · Recorded on an Apple TV running Nova Play with GeForce NOW.*
 
+## Menu en jeu · In-game controls
+
+[![Menu horizontal de Nova Play · Mouse mode selected on Apple TV](Documentation/Screenshots/AppleTV-GameMenu.png)](Documentation/Screenshots/AppleTV-GameMenu.png)
+
+**FR** — Appuyez sur **Retour** sur la Siri Remote pour ouvrir le menu. **Mode souris** permet de déplacer le pointeur avec la télécommande. **Clavier** permet de saisir du texte depuis l’iPhone ou l’Apple TV. **Fenêtres** envoie **Alt + Tab** pour passer à une autre fenêtre du PC distant sans quitter le jeu. Vous pouvez aussi envoyer **Entrée** ou **Échap**, reprendre la partie ou quitter la session.
+
+**EN** — Press **Back** on the Siri Remote to open the in-game menu. **Mouse mode** turns the remote into a pointer, and **Keyboard** lets you type from your iPhone or Apple TV. **Windows** sends **Alt + Tab** to switch to another window on the remote PC without quitting the game. You can also send Enter or Escape, resume play or quit the session.
+
+*Menu du simulateur tvOS sur une image de notre partie de Dishonored 2. · tvOS simulator menu over a frame from our Dishonored 2 recording.*
+
 ## Démo de l’interface · Interface demo
 
 [![Nova Play 1.01 · Voir la vidéo sur Apple TV / Watch the Apple TV demo](Documentation/Video/AppleTV-Preview.jpg)](Documentation/Video/Nova-Play-1.01-Apple-TV.mp4?raw=true)
